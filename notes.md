@@ -1,0 +1,3 @@
+# Meadowcove Ops
+
+Working notes.
